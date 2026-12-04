@@ -36,3 +36,9 @@ Science Communication Design Laboratory, Kagawa University
 
 Third-party software, libraries, data, fonts, images, maps, and other external
 materials remain subject to their respective licenses and terms.
+
+## Scope and third-party rights (2026-12-04)
+
+MIT applies only to original code, and CC BY 4.0 only to original documentation and educational materials, in each case to which the Laboratory holds the necessary rights. GSI maps/elevation tiles, Geological Survey of Japan/AIST seamless geological map service, bundled React/Tailwind and other dependencies are excluded from the Laboratory's MIT/CC grants. Preserve third-party notices and verify licenses of bundled dependencies and data, including derivative exports.
+
+No whole-application reuse clearance is asserted. This notice does not withdraw previously valid grants.
